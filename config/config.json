@@ -1,0 +1,13 @@
+{
+  "input_resolution": {
+    "width": 180,
+    "height": 120
+  },
+  "output_scale": 4,
+  "inference_config": {
+    "model_arch": "m2",
+    "weights_path": "runs/search_p9_01_hourglasslite_final_recommended/checkpoints/model_epoch195_valloss0.112244_20260821-212101.pth",
+    "density_sigma": 8.0
+  }
+}
+

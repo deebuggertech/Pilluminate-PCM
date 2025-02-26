@@ -1,0 +1,6 @@
+torch==2.11.0
+numpy==2.4.4
+opencv-python==4.13.0.92
+scipy==1.17.1
+matplotlib==3.10.8
+tensorboard==2.20.0
